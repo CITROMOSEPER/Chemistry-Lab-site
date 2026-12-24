@@ -132,7 +132,7 @@
   "tutNova": "Nova",
   "no1T": "Add your own key",
   "no1P": "In Settings → AI, choose a provider and paste your API key. It stays in your browser.",
-  "no2T": "Ask about the circuit",
+  "no2T": "Ask about the scene",
   "no3T": "Ask about a part",
   "no3P": "Select parts and press the sparkle in the bar: Nova’s answer is about just those.",
   "no2P": "Menu → “Nova” (or Ctrl + B) opens Nova beside the board. Ask how the scene works or why it doesn’t, or what to build: Nova sees the live values and can build and change things for you."
@@ -270,7 +270,7 @@
   "tutNova": "Nova",
   "no1T": "Add meg a saját kulcsodat",
   "no1P": "A Beállítások → AI alatt válassz szolgáltatót, és illeszd be az API-kulcsodat. A böngésződben marad.",
-  "no2T": "Kérdezz az áramkörről",
+  "no2T": "Kérdezz a jelenetről",
   "no3T": "Kérdezz egy alkatrészről",
   "no3P": "Jelölj ki alkatrészeket, és nyomd meg a csillagot a sávban: Nova válasza csak azokról szól.",
   "no2P": "A Menü → „Nova” (vagy Ctrl + B) a tábla mellett nyitja meg Novát. Kérdezd meg, hogyan működik a jelenet, vagy miért nem, vagy kérd, hogy építsen valamit: látja az élő értékeket, és módosítani is tud helyetted."
@@ -408,7 +408,7 @@
   "tutNova": "Nova",
   "no1T": "Eigenen Schlüssel hinzufügen",
   "no1P": "Wähle unter Einstellungen → KI einen Anbieter und füge deinen API-Schlüssel ein. Er bleibt in deinem Browser.",
-  "no2T": "Nach der Schaltung fragen",
+  "no2T": "Frag zur Szene",
   "no3T": "Nach einem Bauteil fragen",
   "no3P": "Wähle Bauteile aus und drücke den Funken in der Leiste: Novas Antwort bezieht sich nur auf diese.",
   "no2P": "Menü → „Nova“ (oder Strg + B) öffnet Nova neben der Tafel. Frag, wie die Szene funktioniert oder warum nicht, oder was gebaut werden soll: Nova sieht die Live-Werte und kann für dich bauen und ändern."
@@ -546,7 +546,7 @@
   "tutNova": "Nova",
   "no1T": "Ajouter votre clé",
   "no1P": "Dans Réglages → IA, choisissez un fournisseur et collez votre clé API. Elle reste dans votre navigateur.",
-  "no2T": "Poser une question sur le circuit",
+  "no2T": "Posez une question sur le montage",
   "no3T": "Poser une question sur un composant",
   "no3P": "Sélectionnez des composants et appuyez sur l’étincelle dans la barre : la réponse de Nova ne porte que sur eux.",
   "no2P": "Menu → « Nova » (ou Ctrl + B) ouvre Nova à côté du tableau. Demandez comment le montage fonctionne, pourquoi il ne fonctionne pas, ou quoi construire : Nova voit les valeurs en direct et peut construire et modifier pour vous."
@@ -684,7 +684,7 @@
   "tutNova": "Nova",
   "no1T": "Aggiungi la tua chiave",
   "no1P": "In Impostazioni → IA scegli un fornitore e incolla la tua chiave API. Resta nel tuo browser.",
-  "no2T": "Chiedi del circuito",
+  "no2T": "Chiedi del modello",
   "no3T": "Chiedi di un componente",
   "no3P": "Seleziona dei componenti e premi la scintilla nella barra: la risposta di Nova riguarda solo quelli.",
   "no2P": "Menu → «Nova» (o Ctrl + B) apre Nova accanto alla lavagna. Chiedi come funziona il modello, perché non funziona o che cosa costruire: Nova vede i valori dal vivo e può costruire e modificare per te."
@@ -822,7 +822,7 @@
   "tutNova": "Nova",
   "no1T": "Añade tu propia clave",
   "no1P": "En Ajustes → IA, elige un proveedor y pega tu clave de API. Se queda en tu navegador.",
-  "no2T": "Pregunta por el circuito",
+  "no2T": "Pregunta por el montaje",
   "no3T": "Pregunta por un componente",
   "no3P": "Selecciona componentes y pulsa la chispa de la barra: la respuesta de Nova trata solo de ellos.",
   "no2P": "Menú → «Nova» (o Ctrl + B) abre Nova junto a la pizarra. Pregunta cómo funciona el montaje, por qué no, o qué construir: Nova ve los valores en vivo y puede construir y cambiar cosas por ti."
@@ -960,7 +960,7 @@
   "tutNova": "Nova",
   "no1T": "Adicione a sua chave",
   "no1P": "Em Ajustes → IA, escolha um fornecedor e cole a sua chave de API. Fica no seu navegador.",
-  "no2T": "Pergunte sobre o circuito",
+  "no2T": "Pergunte sobre o modelo",
   "no3T": "Pergunte sobre um componente",
   "no3P": "Selecione componentes e prima a faísca na barra: a resposta da Nova é só sobre eles.",
   "no2P": "Menu → «Nova» (ou Ctrl + B) abre a Nova ao lado do quadro. Pergunte como funciona o modelo, porque não funciona, ou o que montar: a Nova vê os valores ao vivo e pode montar e alterar coisas por si."
@@ -1098,7 +1098,7 @@
   "tutNova": "Nova",
   "no1T": "Добавьте свой ключ",
   "no1P": "В «Настройки → ИИ» выберите провайдера и вставьте свой API-ключ. Он остаётся в вашем браузере.",
-  "no2T": "Спросите о схеме",
+  "no2T": "Спросите о сцене",
   "no3T": "Спросите о компоненте",
   "no3P": "Выделите компоненты и нажмите на искру в панели: ответ Nova будет только о них.",
   "no2P": "Меню → «Nova» (или Ctrl + B) открывает Nova рядом с доской. Спросите, как работает сцена, почему не работает, или что собрать: Nova видит значения вживую и может собирать и менять за вас."
@@ -1236,7 +1236,7 @@
   "tutNova": "Nova",
   "no1T": "Додайте свій ключ",
   "no1P": "У «Налаштування → ШІ» виберіть провайдера й вставте свій API-ключ. Він залишається у вашому браузері.",
-  "no2T": "Запитайте про схему",
+  "no2T": "Запитайте про сцену",
   "no3T": "Запитайте про компонент",
   "no3P": "Виділіть компоненти й натисніть іскру на панелі: відповідь Nova буде лише про них.",
   "no2P": "Меню → «Nova» (або Ctrl + B) відкриває Nova поруч із дошкою. Запитайте, як працює сцена, чому не працює, або що зібрати: Nova бачить значення наживо й може збирати та змінювати за вас."
@@ -1374,7 +1374,7 @@
   "tutNova": "Nova",
   "no1T": "Kendi anahtarınızı ekleyin",
   "no1P": "Ayarlar → Yapay zekâ’da bir sağlayıcı seçin ve API anahtarınızı yapıştırın. Tarayıcınızda kalır.",
-  "no2T": "Devreyi sorun",
+  "no2T": "Sahneyi sorun",
   "no3T": "Bir parçayı sorun",
   "no3P": "Parçaları seçin ve çubuktaki kıvılcıma basın: Nova’nın cevabı yalnızca onlarla ilgili olur.",
   "no2P": "Menü → “Nova” (ya da Ctrl + B) Nova’yı tahtanın yanında açar. Sahnenin nasıl çalıştığını, neden çalışmadığını ya da ne kurulacağını sorun: Nova canlı değerleri görür ve sizin için kurup değiştirebilir."
@@ -1512,7 +1512,7 @@
   "tutNova": "Nova",
   "no1T": "添加你自己的密钥",
   "no1P": "在 设置 → AI 中选择服务商并粘贴你的 API 密钥。它只保存在你的浏览器中。",
-  "no2T": "询问电路",
+  "no2T": "询问场景",
   "no3T": "询问某个元件",
   "no3P": "选中元件，按工具栏里的闪光图标：Nova 只针对这些元件回答。",
   "no2P": "菜单 →“Nova”（或 Ctrl + B）会在白板旁打开 Nova。问它场景如何工作、为什么不工作，或让它搭建：Nova 能看到实时数值，还能替你搭建和修改。"
@@ -1650,7 +1650,7 @@
   "tutNova": "Nova",
   "no1T": "自分のキーを追加",
   "no1P": "設定 → AI でプロバイダーを選び、API キーを貼り付けます。キーはブラウザーに保存されます。",
-  "no2T": "回路について質問する",
+  "no2T": "シーンについて聞く",
   "no3T": "部品について質問する",
   "no3P": "部品を選んでバーのきらめきボタンを押すと、Nova はその部品についてだけ答えます。",
   "no2P": "メニュー →「Nova」（または Ctrl + B）でボードの横に Nova が開きます。シーンがどう動くか、なぜ動かないか、何を作るかを聞いてみましょう。Nova はリアルタイムの値を見て、組み立てたり変更したりできます。"
@@ -1788,7 +1788,7 @@
   "tutNova": "Nova",
   "no1T": "أضف مفتاحك",
   "no1P": "في الإعدادات ← الذكاء الاصطناعي، اختر مزودًا والصق مفتاح API الخاص بك. يبقى في متصفحك.",
-  "no2T": "اسأل عن الدائرة",
+  "no2T": "اسأل عن التجربة",
   "no3T": "اسأل عن قطعة",
   "no3P": "حدد قطعًا واضغط على الشرارة في الشريط: تكون إجابة Nova عنها وحدها.",
   "no2P": "القائمة ← «Nova» (أو Ctrl + B) تفتح Nova بجانب اللوح. اسأل كيف تعمل التجربة، أو لماذا لا تعمل، أو ماذا تبني: ترى Nova القيم مباشرة ويمكنها البناء والتغيير لك."
@@ -1926,7 +1926,7 @@
   "tutNova": "Nova",
   "no1T": "अपनी कुंजी जोड़ें",
   "no1P": "सेटिंग्स → AI में कोई प्रदाता चुनें और अपनी API कुंजी चिपकाएँ। यह आपके ब्राउज़र में ही रहती है।",
-  "no2T": "सर्किट के बारे में पूछें",
+  "no2T": "दृश्य के बारे में पूछें",
   "no3T": "किसी पुर्ज़े के बारे में पूछें",
   "no3P": "पुर्ज़े चुनें और बार में चमक वाला बटन दबाएँ: Nova का जवाब सिर्फ़ उन्हीं के बारे में होगा।",
   "no2P": "मेनू → “Nova” (या Ctrl + B) बोर्ड के पास Nova खोलता है। पूछिए कि दृश्य कैसे काम करता है, क्यों नहीं करता, या क्या बनाना है: Nova लाइव मान देखती है और आपके लिए बना और बदल सकती है।"
