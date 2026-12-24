@@ -207,6 +207,29 @@ def _(c):
     c.wait(300); c.js("H.$('#bn-canvas').scrollIntoView({ behavior: 'smooth', block: 'center' })"); c.wait(2200)
 
 
+# ---- Nova -------------------------------------------------------------------------------------------
+@clip('nv-key', "await H.example('Daniell cell', { graph: false });\nH.A().openSettings(); await H.sleep(500); H.$('#ai-group').scrollIntoView({ block: 'center' }); await H.sleep(300);\n")
+def _(c):
+    c.tap('#ai-provider [data-value="anthropic"]', 700, after=700)
+    c.tap('#ai-provider [data-value="openai"]', 600, after=700)
+    c.tap('#ai-provider [data-value="gemini"]', 600, after=700)
+    c.tap('#ai-key', 600, after=1200)
+
+
+@clip('nv-open', "await H.example('Daniell cell', { panel: false, graph: false });\n")
+def _(c):
+    c.menu('nova')
+    c.wait(1200)
+    c.move(c.el("document.querySelector('.nv-chip')"), 700); c.wait(700)
+    c.move(c.el("document.querySelectorAll('.nv-chip')[1]"), 500); c.wait(1200)
+
+
+@clip('nv-ask', "await H.example('Daniell cell', { panel: false, graph: false });\n")
+def _(c):
+    c.tap(c.part('beaker:1'), 700, after=600)
+    c.tap('#sel-ai', 700, after=2200)
+
+
 # ---- Groups and stickers ----------------------------------------------------------------------------
 SETUP = "[H.part('bench', 0, 0, { w: 50 }), H.part('tripod', -8, 0), H.part('burner', -8, 0), H.part('beaker', -8, -15, H.has(120, 'cuso4 0.3')), H.line('thermo', -6.5, -31, -6.5, -16)]"
 

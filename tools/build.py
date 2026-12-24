@@ -33,7 +33,7 @@ for lang, extra in json.loads((ROOT / 'content' / 'strings-pages.json').read_tex
 SITE = json.loads((ROOT / 'content' / 'site.json').read_text(encoding='utf-8'))
 LANGS = SITE['langs']                       # [code, own name, English name]
 PAGES = ['', 'features/', 'tutorials/', 'support/', 'privacy/']
-PRIVACY_SECTIONS = [1, 2, 5, 6, 7, 8]        # pv1t/pv1p … in strings-pages.json (numbered as on the sister sites)
+PRIVACY_SECTIONS = [1, 2, 4, 5, 6, 7, 8]        # pv1t/pv1p … in strings-pages.json (numbered as on the sister sites)
 PARA = '\n\n'                               # between paragraphs in a text
 
 e = lambda s: html.escape(s, quote=True)
@@ -176,8 +176,12 @@ CARD_ICONS = [
     '<path class="ink" d="M10 36L38 30" stroke-width="7"/><circle cx="14" cy="14" r="8" fill="#ff3b30" fill-opacity="0.2"/><circle cx="14" cy="14" r="3.5" fill="#ff3b30"/><circle cx="36" cy="12" r="8" fill="#34c759" fill-opacity="0.2"/><circle cx="36" cy="12" r="3.5" fill="#34c759"/>',
     # Exports that open again: a page with the flask inside it
     '<rect class="ink" x="6" y="6" width="30" height="36" rx="4" stroke-width="3.5"/><path d="M18 17h6M19.5 17v6l-6 9.5a1.5 1.5 0 0 0 1.5 2.5h12a1.5 1.5 0 0 0 1.5-2.5l-6-9.5v-6" stroke="#1a6bff" stroke-width="2.6"/><path d="M36 6l6 6" stroke="#ff9500" stroke-width="3"/>',
+    # Nova: a sparkle beside a node
+    '<path d="M24 4Q28 19 44 24Q28 29 24 44Q20 29 4 24Q20 19 24 4Z" fill="#ff7f7f" fill-opacity="0.35" stroke="#ff7f7f" stroke-width="3.5"/><circle class="ink" cx="24" cy="24" r="3.5" stroke-width="3"/>',
+    # The examples: a stack of cards with a play button
+    '<rect x="12" y="5" width="30" height="26" rx="5" stroke="#af52de" stroke-width="3" fill="#af52de" fill-opacity="0.2"/><rect class="ink" x="5" y="14" width="32" height="28" rx="5" stroke-width="3.5"/><path d="M17.5 22v12l10-6z" fill="#ff9500" stroke="#ff9500" stroke-width="2"/>',
 ]
-CARD_ORDER = [1, 2, 3, 4, 5, 6, 7, 8, 9]       # the cards f{n}t/f{n}p and CARD_ICONS[n - 1], as they are shown
+CARD_ORDER = [1, 2, 3, 4, 5, 6, 7, 11, 10, 8, 9]       # the cards f{n}t/f{n}p and CARD_ICONS[n - 1], as they are shown
 
 
 def cards(T, level='h3'):
