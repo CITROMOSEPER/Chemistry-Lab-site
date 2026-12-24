@@ -1,0 +1,259 @@
+{
+ "langs": [
+  [
+   "ar",
+   "العربية",
+   "Arabic"
+  ],
+  [
+   "zh",
+   "中文（普通话）",
+   "Chinese (Mandarin)"
+  ],
+  [
+   "en",
+   "English",
+   "English"
+  ],
+  [
+   "fr",
+   "Français",
+   "French"
+  ],
+  [
+   "de",
+   "Deutsch",
+   "German"
+  ],
+  [
+   "hi",
+   "हिन्दी",
+   "Hindi"
+  ],
+  [
+   "hu",
+   "Magyar",
+   "Hungarian"
+  ],
+  [
+   "it",
+   "Italiano",
+   "Italian"
+  ],
+  [
+   "ja",
+   "日本語",
+   "Japanese"
+  ],
+  [
+   "pt",
+   "Português",
+   "Portuguese"
+  ],
+  [
+   "ru",
+   "Русский",
+   "Russian"
+  ],
+  [
+   "es",
+   "Español",
+   "Spanish"
+  ],
+  [
+   "tr",
+   "Türkçe",
+   "Turkish"
+  ],
+  [
+   "uk",
+   "Українська",
+   "Ukrainian"
+  ]
+ ],
+ "tutorials": [
+  {
+   "key": "tutStart",
+   "steps": [
+    [
+     "st1",
+     "start-examples"
+    ],
+    [
+     "st2",
+     "start-parts"
+    ],
+    [
+     "st3",
+     "start-mix"
+    ],
+    [
+     "st4",
+     "start-run"
+    ]
+   ]
+  },
+  {
+   "key": "tutPour",
+   "steps": [
+    [
+     "po1",
+     "po-hand"
+    ],
+    [
+     "po2",
+     "po-titrate"
+    ],
+    [
+     "po3",
+     "po-filter"
+    ]
+   ]
+  },
+  {
+   "key": "tutHeat",
+   "steps": [
+    [
+     "he1",
+     "he-plate"
+    ],
+    [
+     "he2",
+     "he-burner"
+    ],
+    [
+     "he3",
+     "he-distill"
+    ]
+   ]
+  },
+  {
+   "key": "tutGas",
+   "steps": [
+    [
+     "ga1",
+     "ga-syringe"
+    ],
+    [
+     "ga2",
+     "ga-splint"
+    ]
+   ]
+  },
+  {
+   "key": "tutCurrent",
+   "steps": [
+    [
+     "el1",
+     "el-cell"
+    ],
+    [
+     "el2",
+     "el-lysis"
+    ]
+   ]
+  },
+  {
+   "key": "tutSee",
+   "steps": [
+    [
+     "se1",
+     "se-close"
+    ],
+    [
+     "se2",
+     "se-panel"
+    ],
+    [
+     "se3",
+     "se-graph"
+    ]
+   ]
+  },
+  {
+   "key": "tutMeasure",
+   "steps": [
+    [
+     "me1",
+     "me-sheet"
+    ],
+    [
+     "me2",
+     "me-auto"
+    ],
+    [
+     "me3",
+     "me-sweep"
+    ]
+   ]
+  },
+  {
+   "key": "tutGroups",
+   "steps": [
+    [
+     "gr1",
+     "gr-group"
+    ],
+    [
+     "gr2",
+     "gr-sticker"
+    ],
+    [
+     "gr3",
+     "gr-place"
+    ]
+   ]
+  },
+  {
+   "key": "tutSave",
+   "steps": [
+    [
+     "sa1",
+     "sv-menu"
+    ],
+    [
+     "sa2",
+     "sv-export"
+    ],
+    [
+     "sa3",
+     "sv-share"
+    ]
+   ]
+  },
+  {
+   "key": "tutLive",
+   "steps": [
+    [
+     "li1",
+     "li-laser"
+    ],
+    [
+     "li2",
+     "li-people"
+    ]
+   ]
+  },
+  {
+   "key": "tutLook",
+   "steps": [
+    [
+     "lk1",
+     "lk-theme"
+    ],
+    [
+     "lk3",
+     "lk-lang"
+    ]
+   ]
+  }
+ ],
+ "teasers": [
+  "tutPour",
+  "tutHeat",
+  "tutGas",
+  "tutCurrent",
+  "tutSee",
+  "tutMeasure"
+ ]
+}
